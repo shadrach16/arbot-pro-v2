@@ -2,6 +2,9 @@
 node_modules/
 .pnpm-store/
 
+# Documentation (local only)
+docs/
+
 # Environment files
 .env
 .env.local
