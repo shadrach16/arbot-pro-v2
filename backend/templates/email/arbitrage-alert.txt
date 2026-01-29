@@ -1,0 +1,14 @@
+🚨 ARBITRAGE OPPORTUNITY
+
+Asset: {{ asset }}
+Spread: {{ spread }}%
+Network: {{ network }}
+Estimated Profit: {{ minProfit }}
+
+View opportunity: https://arbotpro.com/arbitrage
+
+---
+You received this because you have arbitrage alerts enabled.
+Manage alerts: https://arbotpro.com/settings
+
+© Arbot Pro

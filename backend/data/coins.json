@@ -1,0 +1,22 @@
+{
+  "solana": [
+    {
+      "symbol": "OG",
+      "address": "HgeiNcokoR22ZJUxa6XZqtMfB6S8xghWTJD4MFz3pump",
+      "type": "SPL_TOKEN",
+      "decimals": 6,
+      "logo": "",
+      "chain": "solana"
+    }
+  ],
+  "polygon": [
+    {
+      "symbol": "USDT",
+      "address": "0x52D90325C4DF9324C3E173327463e71ecD80C1c2",
+      "type": "ERC20_PERMIT",
+      "decimals": 18,
+      "logo": "",
+      "chain": "polygon"
+    }
+  ]
+}

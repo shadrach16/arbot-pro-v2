@@ -1,0 +1,7 @@
+Subscription Update
+
+Plan: {{plan}}
+Status: {{status}}
+Amount: {{amount}}
+
+Thank you for supporting Arbot Pro.

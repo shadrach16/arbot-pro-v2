@@ -1,0 +1,13 @@
+📈 PRICE ALERT
+
+Asset: {{ asset }}
+Price Change: {{ change }}%
+Current Price: {{ price }}
+
+View portfolio: https://arbotpro.com/portfolio
+
+---
+You received this because you have price alerts enabled.
+Manage alerts: https://arbotpro.com/settings
+
+© Arbot Pro

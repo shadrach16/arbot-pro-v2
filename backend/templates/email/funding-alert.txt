@@ -1,0 +1,8 @@
+High Funding Spread Alert
+
+Asset: {{asset}}
+Long: {{longExchange}} ({{longRate}})
+Short: {{shortExchange}} ({{shortRate}})
+Spread: {{spread}}
+Est. APY: {{apy}}
+Next funding in: {{nextFunding}}

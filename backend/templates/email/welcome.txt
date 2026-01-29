@@ -1,0 +1,6 @@
+Welcome to Arbot Pro, {{name}}!
+
+Thanks for joining. Your account is ready.
+Start exploring arbitrage insights and alerts today.
+
+— Arbot Pro
