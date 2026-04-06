@@ -1,0 +1,80 @@
+{
+  "name": "crypto-swap-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "proxy": "http://localhost:5000",
+  "dependencies": {
+    "@base-org/account": "^2.4.0",
+    "@coinbase/wallet-sdk": "^4.2.0",
+    "@gemini-wallet/core": "^0.3.1",
+    "@headlessui/react": "^2.2.9",
+    "@hookform/resolvers": "^5.2.2",
+    "@safe-global/safe-apps-provider": "^0.18.0",
+    "@safe-global/safe-apps-sdk": "^9.1.0",
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "@tanstack/react-query": "^5.62.0",
+    "@uniswap/permit2-sdk": "^1.4.0",
+    "autoprefixer": "^10.4.20",
+    "axios": "^1.7.9",
+    "bs58": "6.0.0",
+    "buffer": "^6.0.3",
+    "clsx": "^2.1.1",
+    "dayjs": "^1.11.19",
+    "ethers": "^6.13.4",
+    "framer-motion": "^11.15.0",
+    "lucide-react": "^0.469.0",
+    "porto": "^0.2.35",
+    "postcss": "^8.4.49",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.71.1",
+    "react-hot-toast": "^2.6.0",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^6.28.0",
+    "react-scripts": "5.0.1",
+    "recharts": "^3.7.0",
+    "socket.io-client": "^4.8.3",
+    "swr": "^2.3.8",
+    "tailwindcss": "^3.4.16",
+    "tweetnacl": "1.0.3",
+    "viem": "^2.21.55",
+    "wagmi": "^3.1.0",
+    "web-vitals": "^5.1.0",
+    "zod": "^4.3.6",
+    "zustand": "^5.0.10"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ],
+    "root": true
+  },
+  "pnpm": {
+    "overrides": {
+      "eslint": "^8.0.0"
+    }
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@metamask/sdk": "0.28.4",
+    "@walletconnect/ethereum-provider": "2.21.1"
+  },
+  "packageManager": "pnpm@10.28.0+sha512.05df71d1421f21399e053fde567cea34d446fa02c76571441bfc1c7956e98e363088982d940465fd34480d4d90a0668bc12362f8aa88000a64e83d0b0e47be48"
+}

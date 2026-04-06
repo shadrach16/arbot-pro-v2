@@ -1,0 +1,75 @@
+/* Import Tailwind's base styles, components, and utilities */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Apply a default font and background color to the body */
+body {
+  background-color: #1A202C; /* Set a dark background color */
+  color: #E2E8F0; /* Set a light default text color */
+}
+
+/* Custom scrollbar for better aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2D3748; /* Darker track */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4A5568; /* Slightly lighter thumb */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6B7280; /* Even lighter on hover */
+}
+
+
+
+.loading-spinner {
+  /* Hide the text visually but keep it for screen readers */
+  color: transparent;
+  font-size: 0; /* Ensures no leftover space from text */
+  position: relative;
+  width: 50px; /* Adjust size as needed */
+  height: 50px; /* Adjust size as needed */
+  border-radius: 50%;
+  border: 4px solid #f3f3f3; /* Light grey border */
+  border-top: 4px solid #3498db; /* Blue top border for the spinner effect */
+  animation: spin 1s linear infinite; /* Spinner animation */
+  display: inline-block; /* Or block, depending on layout */
+  overflow: hidden; /* Ensures content inside pseudo-elements doesn't break out */
+}
+
+/* Keyframe animation for the spinner */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Optional: If you want to center the spinner */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+
+
+*  {
+ font-family: "Work Sans", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+}

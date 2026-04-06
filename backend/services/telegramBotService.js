@@ -135,9 +135,18 @@ async function startBot() {
     console.error(`Telegram bot error for ${ctx.updateType}:`, err.message);
   });
 
-  await bot.launch();
-  botInstance = bot;
-  console.log('✅ Telegram bot started');
+  try {
+    await bot.launch();
+    botInstance = bot;
+    console.log('✅ Telegram bot started');
+  } catch (error) {
+    const message = String(error?.message || error);
+    if (message.includes('409') || message.includes('terminated by other getUpdates request')) {
+      console.warn('⚠️ Telegram bot launch skipped: another polling instance is already running.');
+      return null;
+    }
+    throw error;
+  }
 
   // Graceful shutdown (Issue #3)
   const shutdown = (signal) => {

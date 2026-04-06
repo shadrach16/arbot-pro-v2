@@ -25,8 +25,10 @@ try {
   // Schedule background cleanup jobs
   scheduleCleanup(24); // Run every 24 hours
 
-  // Start Telegram bot service
-  startBot();
+  // Start Telegram bot service without crashing backend on startup errors
+  startBot().catch((error) => {
+    console.error('⚠️ Telegram bot startup failed:', error.message);
+  });
 } catch (error) {
   console.error('❌ Database initialization failed:', error.message);
   if (process.env.NODE_ENV === 'production') {
